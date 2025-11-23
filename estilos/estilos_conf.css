@@ -1,0 +1,125 @@
+/* General */
+body {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/*menu*/
+.navbar {
+    color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.logo img{
+    width: 100px;
+    height: 100px;
+}
+label{
+    font-size: 100px;
+    color: #4696E6;
+}
+.menu-toggle {
+    background: none;
+    border: none;
+    font-size: 80px;
+    font-weight: bold;
+    display: block;
+}
+.nav-links {
+    list-style: none;
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #d4f3ff;
+    position: absolute;
+    top: 150px;
+    left: 0;
+    padding: 10px 0;
+    justify-content: center;
+}
+.nav-links li{
+    justify-content: center;
+    padding-top: 10px;
+}
+.nav-links img{
+    width: 60px;
+    height: 60px;
+    margin-left: 10px;
+}
+.nav-links li a {
+    color: #000;
+    text-decoration: none;
+    margin-left: 5px;
+    font-size: 50px;
+}
+.nav-links.show {
+        display: flex;
+}
+
+/*titulo*/
+.titulo{
+    display: flex;
+    align-items: center;
+    margin-top: 80px;
+}
+.titulo img{
+    width: 80px;
+    height: 80px;
+    margin-left: 25px;
+}
+.titulo h2{
+    margin-left: 15px;
+    font-size: 50px;
+}
+
+/*formulario*/
+.formulario{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 50px;
+}
+.formulario input{
+    background: #d4f3ff;
+    border: 2px solid #000;
+    border-radius: 5px;
+    padding: 10px;
+    width: 500px;
+    font-size: 40px;
+}
+.formulario button{
+    border: none;
+    border-radius: 5px;
+    background: #000;
+    color: #fff;
+    padding: 10px;
+    width: 300px;
+    font-size: 50px;
+    margin-top: 20px;
+}
+.formulario h3{
+    font-size: 50px;
+}
+
+/*tabla*/
+.tabla{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 35px;
+}
+th{
+    background: #89c4fe;
+    font-size: 40px;
+}
+.tabla h3{
+    font-size: 50px;
+}

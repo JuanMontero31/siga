@@ -1,0 +1,125 @@
+/* General */
+body {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/*menu*/
+.navbar {
+    color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+}
+.logo img{
+    width: 40px;
+    height: 40px;
+}
+label{
+    font-size: 40px;
+    color: #4696E6;
+}
+.menu-toggle {
+    background: none;
+    border: none;
+    font-size: 24px;
+    font-weight: bold;
+    display: block;
+    color: #fff;
+}
+.nav-links {
+    list-style: none;
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #d4f3ff;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    padding: 10px 0;
+    justify-content: center;
+}
+.nav-links li{
+    justify-content: center;
+    padding-top: 10px;
+}
+.nav-links img{
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+.nav-links li a {
+    color: #000;
+    text-decoration: none;
+    margin-left: 5px;
+}
+.nav-links.show {
+        display: flex;
+}
+
+/*titulo*/
+.titulo{
+    display: flex;
+    align-items: center;
+}
+.titulo img{
+    width: 30px;
+    height: 30px;
+    margin-left: 25px;
+}
+.titulo h1{
+    margin-left: 15px;
+}
+
+
+/*formulario*/
+.formulario{
+    width: 40%;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    padding: 40px;
+}
+.formulario h4{
+    text-align: left;
+    margin-bottom: 0;
+}
+.formulario input{
+    background: #d4f3ff;
+    border: 2px solid #000;
+    border-radius: 5px;
+    padding: 10px;
+}
+.formulario button{
+    border: 2px solid #000;
+    border-radius: 5px;
+    background: #000;
+    color: #fff;
+    padding: 10px;
+    width: 95px;
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+.formulario button:hover{
+    background: #fff;
+    color: #000;
+}
+.formulario p{
+    font-weight: 500;
+    font-size: 12px;
+}
+.formulario a{
+    text-decoration: none;
+    color: #4696E6;
+    font-size: 12px;
+}
+.formulario a:hover{
+    color: #000;
+}

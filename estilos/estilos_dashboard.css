@@ -1,0 +1,111 @@
+/* General */
+body {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/*menu*/
+.navbar {
+    color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.logo img{
+    width: 100px;
+    height: 100px;
+}
+label{
+    font-size: 100px;
+    color: #4696E6;
+}
+.menu-toggle {
+    background: none;
+    border: none;
+    font-size: 80px;
+    font-weight: bold;
+    display: block;
+}
+.nav-links {
+    list-style: none;
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #d4f3ff;
+    position: absolute;
+    top: 150px;
+    left: 0;
+    padding: 10px 0;
+    justify-content: center;
+}
+.nav-links li{
+    justify-content: center;
+    padding-top: 10px;
+}
+.nav-links img{
+    width: 60px;
+    height: 60px;
+    margin-left: 10px;
+}
+.nav-links li a {
+    color: #000;
+    text-decoration: none;
+    margin-left: 5px;
+    font-size: 50px;
+}
+.nav-links.show {
+        display: flex;
+}
+
+/*titulo*/
+.titulo{
+    display: flex;
+    align-items: center;
+    margin-top: 80px;
+}
+.titulo img{
+    width: 80px;
+    height: 80px;
+    margin-left: 25px;
+}
+.titulo h1{
+    margin-left: 15px;
+    font-size: 50px;
+}
+
+/*menu filtros*/
+#filtros{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+    width: 90%;
+}
+#filtros a{
+    text-decoration: none;
+    color: #4696E6;
+    font-size: 50px;
+}
+#filtros a.activo{
+    color: #005a7d;
+}
+
+/*Datos*/
+#total{
+    font-size: 65px;
+    margin-top: 100px;
+}
+
+#gasto{
+    font-size: 85px;
+}
+
+canvas{
+    margin-top: 80px;
+}
+

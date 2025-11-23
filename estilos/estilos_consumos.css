@@ -1,0 +1,109 @@
+/* General */
+body {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/*menu*/
+.navbar {
+    color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.logo img{
+    width: 100px;
+    height: 100px;
+}
+label{
+    font-size: 100px;
+    color: #4696E6;
+}
+.menu-toggle {
+    background: none;
+    border: none;
+    font-size: 80px;
+    font-weight: bold;
+    display: block;
+}
+.nav-links {
+    list-style: none;
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #d4f3ff;
+    position: absolute;
+    top: 150px;
+    left: 0;
+    padding: 10px 0;
+    justify-content: center;
+}
+.nav-links li{
+    justify-content: center;
+    padding-top: 10px;
+}
+.nav-links img{
+    width: 60px;
+    height: 60px;
+    margin-left: 10px;
+}
+.nav-links li a {
+    color: #000;
+    text-decoration: none;
+    margin-left: 5px;
+    font-size: 50px;
+}
+.nav-links.show {
+        display: flex;
+}
+
+/*titulo*/
+.titulo{
+    display: flex;
+    align-items: center;
+    margin-top: 80px;
+}
+.titulo img{
+    width: 80px;
+    height: 80px;
+    margin-left: 25px;
+}
+.titulo h2{
+    margin-left: 15px;
+    font-size: 50px;
+}
+
+/*tabla*/
+.tabla-scroll {
+    width: 90%;
+    max-height: 800px;
+    overflow-y: auto;
+    border: 2px solid #000;
+    margin-top: 50px;
+}
+.tabla-scroll table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.tabla-scroll th, .tabla-scroll td {
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #000;
+}
+.tabla-scroll thead th {
+    position: sticky;
+    top: 0;
+    background: #89c4fe;
+    z-index: 1;
+    font-size: 40px;
+}
+.tabla-scroll td{
+    font-size: 40px;
+    font-weight: 400;
+}
